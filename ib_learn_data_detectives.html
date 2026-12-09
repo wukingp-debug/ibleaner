@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IB Learn | MYP Grade 6 Mathematics</title>
+<style>
+:root{--navy:#173b67;--blue:#2867a8;--pale:#edf4fb;--ink:#17283d;--muted:#68788b;--line:#e1e8f0;--green:#16845b;--bg:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+button{font:inherit;cursor:pointer}.top{background:var(--navy);color:white;padding:16px max(22px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:21px;font-weight:800;letter-spacing:.3px}.brand small{display:block;font-size:11px;font-weight:500;opacity:.75;letter-spacing:1px;margin-top:2px}
+.topright{display:flex;align-items:center;gap:10px}.pill{border:1px solid #ffffff55;border-radius:999px;padding:7px 12px;font-size:12px}
+.lang{background:#fff;color:var(--navy);border:0;border-radius:8px;padding:8px 12px;font-weight:700}
+.wrap{max-width:1180px;margin:26px auto;padding:0 20px}.hero{background:linear-gradient(120deg,#173b67,#2867a8);color:#fff;border-radius:18px;padding:28px 30px;display:flex;justify-content:space-between;align-items:center;gap:24px;box-shadow:0 10px 28px #173b6718}
+.eyebrow{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;opacity:.8}.hero h1{font-size:34px;margin:8px 0}.hero p{margin:0;color:#dbe9f8;max-width:620px;line-height:1.6}.hero-stat{min-width:150px;background:#ffffff16;border:1px solid #ffffff2b;border-radius:14px;padding:16px}.hero-stat strong{font-size:28px;display:block}.layout{display:grid;grid-template-columns:250px 1fr;gap:22px;margin-top:22px}
+.side,.panel{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 12px #14263b08}.side{padding:16px;height:max-content}.side h3{font-size:13px;color:var(--muted);margin:4px 8px 12px;text-transform:uppercase;letter-spacing:.8px}
+.navitem{width:100%;border:0;background:transparent;text-align:left;padding:11px 12px;border-radius:9px;color:var(--ink);display:flex;justify-content:space-between;gap:8px;margin:3px 0}
+.navitem.active{background:var(--pale);color:var(--blue);font-weight:700}.navitem:disabled{opacity:.45;cursor:not-allowed}.tag{font-size:10px;color:#8290a0;background:#f0f2f5;border-radius:20px;padding:3px 7px;white-space:nowrap}
+.main{min-width:0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tab{border:1px solid var(--line);background:white;color:var(--muted);padding:9px 15px;border-radius:9px}.tab.active{background:var(--navy);border-color:var(--navy);color:white}
+.panel{padding:24px;margin-bottom:16px}.panel h2{font-size:22px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.kicker{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px}
+.callout{background:var(--pale);border-left:4px solid var(--blue);border-radius:8px;padding:14px 16px;line-height:1.6;margin:14px 0}.muted{color:var(--muted)}.btn{background:var(--blue);color:white;border:0;border-radius:9px;padding:10px 15px;font-weight:700}.btn.secondary{background:white;color:var(--blue);border:1px solid #cbd9e8}.btn:disabled{opacity:.4;cursor:not-allowed}
+.lesson{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden}.lesson summary{padding:15px 17px;cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}.lesson summary::-webkit-details-marker{display:none}.lesson .body{padding:0 17px 17px;line-height:1.65;color:#35465a;font-size:14px}.lesson .body strong{color:var(--ink)}.lesson .body li{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{background:#f6f8fb}
+.question{padding:16px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.question h3{font-size:15px;margin:0 0 12px}.option{display:block;padding:9px 11px;border:1px solid var(--line);border-radius:8px;margin:7px 0;cursor:pointer;font-size:14px}.option input{margin-right:8px}.feedback{padding:10px 12px;border-radius:8px;background:#f2f6fa;font-size:13px;margin-top:8px}.correct{color:var(--green);font-weight:700}.wrong{color:#b54747;font-weight:700}
+.progressbar{height:9px;background:#e9eef4;border-radius:20px;overflow:hidden}.progressbar span{display:block;height:100%;background:#2c9a70;width:0}
+.chatbox{border:1px solid var(--line);border-radius:12px;overflow:hidden}.chathead{background:#f5f8fc;padding:13px 15px;font-weight:700}.chatbody{padding:16px;min-height:145px;font-size:14px;line-height:1.6}.chatinput{display:flex;border-top:1px solid var(--line)}.chatinput input{flex:1;border:0;padding:13px;outline:0;min-width:0}.chatinput button{margin:7px}
+footer{text-align:center;color:#8995a4;font-size:11px;padding:22px}
+.hidden{display:none!important}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.side{display:flex;overflow:auto;gap:5px}.side h3{display:none}.navitem{white-space:nowrap;width:auto}.hero{padding:22px;align-items:flex-start}.hero h1{font-size:27px}.hero-stat{min-width:100px}.grid{grid-template-columns:1fr}.panel{padding:18px}.top{padding:13px 18px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">IB LEARN<small>LEARNING & ASSESSMENT PLATFORM</small></div>
+  <div class="topright"><span class="pill">MYP · GRADE 6</span><button class="lang" id="langBtn">中文 / EN</button></div>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div><div class="eyebrow" data-i18n="eyebrow">MYP MATHEMATICS · UNIT 5</div><h1>Data Detectives</h1><p data-i18n="heroText">成为数据侦探：学习收集、整理、表示和解释数据，用证据支持你的结论。</p></div>
+    <div class="hero-stat"><strong id="progressNum">0%</strong><span data-i18n="progress">学习进度</span><div class="progressbar" style="margin-top:10px"><span id="heroBar"></span></div></div>
+  </section>
+  <div class="layout">
+    <aside class="side">
+      <h3 data-i18n="courseMenu">课程目录</h3>
+      <button class="navitem active" data-page="overview">⌂ <span data-i18n="overview">单元首页</span></button>
+      <button class="navitem" data-page="lesson">01 <span data-i18n="lesson0">统计思维与数据类型</span></button>
+      <button class="navitem" disabled>02 <span>Stem-and-Leaf Plots</span><span class="tag">Soon</span></button>
+      <button class="navitem" disabled>03 <span>Measures of Center</span><span class="tag">Soon</span></button>
+      <button class="navitem" disabled>04 <span>Quartiles & Box Plots</span><span class="tag">Soon</span></button>
+      <button class="navitem" disabled>05 <span>Data Spread & MAD</span><span class="tag">Soon</span></button>
+      <button class="navitem" data-page="quiz">✓ <span data-i18n="diagnostic">知识诊断</span></button>
+      <button class="navitem" data-page="tutor">✦ <span data-i18n="aiTutor">AI 数学导师</span></button>
+      <button class="navitem" data-page="report">▤ <span data-i18n="report">学习报告</span></button>
+    </aside>
+    <main class="main">
+      <div class="tabs">
+        <button class="tab active" data-page="overview" data-i18n="overview">单元首页</button>
+        <button class="tab" data-page="lesson" data-i18n="learn">学习课程</button>
+        <button class="tab" data-page="quiz" data-i18n="diagnostic">知识诊断</button>
+        <button class="tab" data-page="report" data-i18n="report">学习报告</button>
+      </div>
+      <section id="overview" class="page">
+        <div class="panel">
+          <div class="kicker">YOUR LEARNING JOURNEY</div><h2 data-i18n="welcome">欢迎来到 Data Detectives</h2>
+          <p class="sub" data-i18n="welcomeSub">本单元将带你探索数据如何帮助我们理解真实世界。</p>
+          <div class="grid">
+            <div class="card"><div class="kicker">01 · LEARN</div><h3 data-i18n="cardLearn">双语知识学习</h3><p data-i18n="cardLearnD">通过概念、例子和常见错误建立统计学基础。</p><button class="btn secondary" onclick="showPage('lesson')" data-i18n="startLearn">开始学习</button></div>
+            <div class="card"><div class="kicker">02 · CHECK</div><h3 data-i18n="cardTest">知识点诊断</h3><p data-i18n="cardTestD">完成原创小测，查看答案解析和当前表现。</p><button class="btn secondary" onclick="showPage('quiz')" data-i18n="startTest">开始测试</button></div>
+            <div class="card"><div class="kicker">03 · ASK</div><h3 data-i18n="cardAI">AI 数学导师</h3><p data-i18n="cardAID">通过提问和提示，帮助你理解概念，而不是直接抄答案。</p><button class="btn secondary" onclick="showPage('tutor')" data-i18n="askAI">向导师提问</button></div>
+            <div class="card"><div class="kicker">04 · GROW</div><h3 data-i18n="cardProgress">学习成长报告</h3><p data-i18n="cardProgressD">查看课程完成情况和最近一次诊断成绩。</p><button class="btn secondary" onclick="showPage('report')" data-i18n="viewReport">查看报告</button></div>
+          </div>
+        </div>
+        <div class="panel"><h2 data-i18n="unitMap">本单元学习地图</h2><p class="sub" data-i18n="unitMapSub">当前开放第一课，其余单元内容将在后续逐步加入。</p>
+          <div class="grid">
+            <div class="card"><span class="tag">AVAILABLE</span><h3>Lesson 0 · Statistical Thinking & Data Types</h3><p>统计思维、统计问题、数据类型、数据收集与偏差。</p></div>
+            <div class="card"><span class="tag">COMING SOON</span><h3>Stem-and-Leaf Plots</h3><p>茎叶图</p></div>
+            <div class="card"><span class="tag">COMING SOON</span><h3>Mean, Median, Mode & Range</h3><p>平均数、中位数、众数与极差</p></div>
+            <div class="card"><span class="tag">COMING SOON</span><h3>Quartiles, Box Plots & MAD</h3><p>四分位数、箱线图与平均绝对偏差</p></div>
+          </div>
+        </div>
+      </section>
+      <section id="lesson" class="page hidden">
+        <div class="panel"><div class="kicker">LESSON 0 · FOUNDATION</div><h2 data-i18n="lessonTitle">统计思维与数据类型</h2><p class="sub">Statistical Thinking & Data Types · MYP Grade 6 Mathematics</p>
+          <div class="callout"><strong data-i18n="objectives">学习目标 Learning Objectives</strong><br><span data-i18n="objectivesText">识别统计问题；区分类别数据和数值数据；理解离散与连续数据；了解数据收集、总体、样本和偏差。</span></div>
+          <details class="lesson" open><summary><span>01 · What is Statistics? 什么是统计学？</span><span>＋</span></summary><div class="body"><p><strong>Statistics</strong> is the process of collecting, organizing, representing, analyzing and interpreting data.</p><p>统计学是收集、整理、表示、分析和解释数据的过程。</p><p><strong>Example 例子：</strong>调查班级学生每周阅读的时间，整理数据并分析阅读习惯。</p></div></details>
+          <details class="lesson"><summary><span>02 · Statistical Questions 统计问题</span><span>＋</span></summary><div class="body"><p>A statistical question anticipates a variety of responses and can be answered by collecting data.</p><p>统计问题可以通过收集数据回答，并且通常预期会出现多种不同答案。</p><p><strong>Example：</strong>“How many hours do Grade 6 students study each week?” 是统计问题，因为不同学生的答案可能不同。</p><p><strong>Compare：</strong>“How many days are in a week?” 通常不是统计问题，因为答案固定。</p></div></details>
+          <details class="lesson"><summary><span>03 · Types of Data 数据类型</span><span>＋</span></summary><div class="body"><p><strong>Categorical data 类别数据：</strong>将数据分为不同类别，例如 favourite sport、eye colour。</p><p><strong>Numerical data 数值数据：</strong>以数字表示，例如 height、number of books。</p><table><tr><th>Type</th><th>Meaning</th><th>Example</th></tr><tr><td>Discrete 离散</td><td>Counted values, usually whole numbers</td><td>Number of siblings</td></tr><tr><td>Continuous 连续</td><td>Measured values within a range</td><td>Height, time</td></tr></table><p>相关术语：Qualitative（定性）、Quantitative（定量）、Primary Data（一手数据）、Secondary Data（二手数据）。这些分类关注的角度不同，不应混为同一层级。</p></div></details>
+          <details class="lesson"><summary><span>04 · Collecting Data 数据收集</span><span>＋</span></summary><div class="body"><p><strong>Survey 问卷：</strong>询问学生喜欢的运动。</p><p><strong>Observation 观察：</strong>记录图书馆每天的访客人数。</p><p><strong>Experiment 实验：</strong>改变条件并观察结果。</p><p><strong>Existing data 已有数据：</strong>使用已经发布的统计资料。</p></div></details>
+          <details class="lesson"><summary><span>05 · Population, Sample & Bias 总体、样本与偏差</span><span>＋</span></summary><div class="body"><p><strong>Population 总体：</strong>研究所关注的整个群体。</p><p><strong>Sample 样本：</strong>从总体中选取的一部分对象。</p><p><strong>Bias 偏差：</strong>数据收集方式使结果倾向某一方向。</p><p>Example：只询问篮球队员最喜欢的运动，不能公平代表全校学生。</p></div></details>
+          <div class="callout"><strong data-i18n="remember">记住 Remember</strong><br><span data-i18n="rememberText">数据分类时先问：它描述类别，还是表示数量？如果是数量，它是计数还是测量？</span></div>
+          <button class="btn" onclick="markLesson()" data-i18n="completeLesson">标记本课已学习</button>
+        </div>
+      </section>
+      <section id="quiz" class="page hidden">
+        <div class="panel"><div class="kicker">DIAGNOSTIC · 5 QUESTIONS</div><h2 data-i18n="quizTitle">知识点诊断</h2><p class="sub" data-i18n="quizSub">选择最合适的答案。提交后查看解析。此为平台原创练习。</p>
+          <div id="questions"></div><button class="btn" id="submitQuiz" onclick="submitQuiz()" data-i18n="submit">提交答案</button><div id="quizResult"></div>
+        </div>
+      </section>
+      <section id="tutor" class="page hidden">
+        <div class="panel"><div class="kicker">AI LEARNING COACH</div><h2 data-i18n="tutorTitle">AI 数学导师</h2><p class="sub" data-i18n="tutorSub">输入你不理解的概念，导师会先给提示，再帮助你自己推理。</p>
+          <div class="chatbox"><div class="chathead">✦ IB Learn Tutor · Statistical Thinking</div><div class="chatbody" id="chatBody"><strong>导师：</strong>你好！我们可以一起学习统计问题、数据类型和抽样。你最想弄懂哪一个？<br><span class="muted">Tutor: Hi! Ask me about statistical questions, data types or sampling.</span></div><div class="chatinput"><input id="chatInput" placeholder="例如：离散数据和连续数据有什么区别？"><button class="btn" onclick="askTutor()">发送</button></div></div>
+          <p class="muted" style="font-size:12px;margin-top:12px">说明：当前版本提供本地教学提示演示，尚未连接实时 AI 服务。正式 AI 对话需配置安全的服务端 API。</p>
+        </div>
+      </section>
+      <section id="report" class="page hidden">
+        <div class="panel"><div class="kicker">MY PROGRESS</div><h2 data-i18n="reportTitle">我的学习报告</h2><p class="sub" data-i18n="reportSub">本设备上的学习记录概览。</p>
+          <div class="grid"><div class="card"><div class="kicker" data-i18n="lessonStatus">课程状态</div><h3 id="lessonStatus">Not started</h3></div><div class="card"><div class="kicker" data-i18n="lastScore">最近测试</div><h3 id="lastScore">Not tested</h3></div></div>
+          <div class="card" style="margin-top:14px"><h3 data-i18n="nextStep">建议下一步</h3><p id="recommendation">先学习 Lesson 0，再完成知识诊断。</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<footer>IB Learn · Independent learning resource · Not affiliated with or endorsed by the International Baccalaureate Organization.</footer>
+<script>
+const quiz=[
+{q:"Which is a statistical question? 哪个是统计问题？",o:["What is your age?","How old are Grade 6 students?","How many days are in a week?"],a:1,e:"针对一组学生收集数据，答案可能不同。 It expects a variety of responses."},
+{q:"Which is continuous data? 哪个是连续数据？",o:["Number of pets","Number of books","Height of students"],a:2,e:"身高是测量值，可以在范围内取不同数值。 Height is measured."},
+{q:"Number of siblings is… 兄弟姐妹人数属于？",o:["Continuous 连续","Discrete 离散","Categorical 类别"],a:1,e:"人数是计数数据，通常为整数。 It is counted."},
+{q:"Data collected directly through your own survey is… 自己调查收集的数据是？",o:["Primary data 一手数据","Secondary data 二手数据","Continuous data 连续数据"],a:0,e:"自己直接收集的数据是一手数据。"},
+{q:"Surveying only basketball players about favourite sports may cause… 只调查篮球队员可能造成？",o:["Random sampling 随机抽样","Bias 偏差","Continuous data 连续数据"],a:1,e:"样本不能公平代表所有学生。 The sample may not represent the population."}
+];
+let lang="zh", lessonDone=false,last=null;
+function showPage(id){document.querySelectorAll(".page").forEach(x=>x.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll("[data-page]").forEach(x=>x.classList.toggle("active",x.dataset.page===id));if(id==="report")updateReport();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("[data-page]").forEach(x=>x.addEventListener("click",()=>showPage(x.dataset.page)));
+function markLesson(){lessonDone=true;updateProgress();alert(lang==="zh"?"已记录本课学习完成！":"Lesson marked as completed!")}
+function updateProgress(){let p=(lessonDone?50:0)+(last!==null?50:0);document.getElementById("progressNum").textContent=p+"%";document.getElementById("heroBar").style.width=p+"%"}
+function renderQuiz(){document.getElementById("questions").innerHTML=quiz.map((q,i)=>`<div class="question"><h3>Q${i+1}. ${q.q}</h3>${q.o.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${o}</label>`).join("")}<div id="fb${i}"></div></div>`).join("")}
+function submitQuiz(){let score=0,answered=0;quiz.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`);if(v){answered++;if(+v.value===q.a)score++;document.getElementById("fb"+i).innerHTML=`<div class="feedback"><span class="${+v.value===q.a?"correct":"wrong"}">${+v.value===q.a?"Correct ✓":"Correct answer: "+String.fromCharCode(65+q.a)}</span><br>${q.e}</div>`}});if(answered<quiz.length){alert(lang==="zh"?"请先完成全部题目。":"Please answer all questions first.");return}last=score;updateProgress();document.getElementById("quizResult").innerHTML=`<div class="callout"><strong>${lang==="zh"?"本次成绩":"Your score"}：${score}/${quiz.length}</strong><br>${score>=4?(lang==="zh"?"表现很好！继续挑战更复杂的应用题。":"Great work! Try more challenging applications."): (lang==="zh"?"建议复习课程内容后重新测试。":"Review the lesson and try again.")}</div>`;document.getElementById("submitQuiz").disabled=true;document.querySelectorAll("#questions input").forEach(x=>x.disabled=true)}
+function updateReport(){document.getElementById("lessonStatus").textContent=lessonDone?(lang==="zh"?"已完成":"Completed"):(lang==="zh"?"尚未完成":"Not started");document.getElementById("lastScore").textContent=last===null?(lang==="zh"?"尚未测试":"Not tested"):`${last}/5`;document.getElementById("recommendation").textContent=last===null?(lang==="zh"?"先学习 Lesson 0，再完成知识诊断。":"Study Lesson 0, then take the diagnostic."):(last>=4?(lang==="zh"?"基础掌握良好，可以进入下一主题。":"Good foundation. Continue to the next topic."):(lang==="zh"?"复习数据分类和抽样概念，再重新测试。":"Review data types and sampling, then retake the quiz."))}
+function askTutor(){let input=document.getElementById("chatInput"),v=input.value.trim();if(!v)return;let body=document.getElementById("chatBody");body.innerHTML+=`<p><strong>你：</strong>${escapeHtml(v)}</p><p><strong>导师：</strong>${tutorReply(v)}</p>`;input.value=""}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function tutorReply(v){let s=v.toLowerCase();if(s.includes("离散")||s.includes("连续")||s.includes("discrete")||s.includes("continuous"))return "先想一想：这个数据是通过“数出来”还是“测量出来”的？例如兄弟姐妹人数是数出来的，所以是离散数据；身高是测量出来的，所以是连续数据。Can you think of another example?";if(s.includes("统计问题")||s.includes("statistical question"))return "判断关键：这个问题是否针对一组对象，并且预期答案会有变化？试着比较“你的身高是多少？”和“六年级学生的身高是多少？”";if(s.includes("偏差")||s.includes("bias")||s.includes("抽样")||s.includes("sample"))return "想一想：你的样本能代表整个研究群体吗？如果只问篮球队员他们最喜欢什么运动，结果会公平吗？";if(s.includes("类别")||s.includes("categorical"))return "类别数据是把对象分组，例如最喜欢的运动、眼睛颜色。它回答的是“属于哪一类”，而不是“有多少”。";return "我们一步一步来。先告诉我你认为这个概念是什么意思，再给我一个生活中的例子。我会根据你的回答给提示，而不是直接替你完成。"}
+const translations={
+en:{eyebrow:"MYP MATHEMATICS · UNIT 5",heroText:"Become a data detective: collect, organize, represent and interpret data to support conclusions with evidence.",progress:"Learning progress",courseMenu:"COURSE MENU",overview:"Unit overview",lesson0:"Statistical Thinking & Data Types",diagnostic:"Diagnostic",aiTutor:"AI Tutor",report:"My report",learn:"Learn",welcome:"Welcome to Data Detectives",welcomeSub:"Explore how data helps us understand the real world.",cardLearn:"Bilingual lessons",cardLearnD:"Build your statistics foundation through concepts, examples and common mistakes.",startLearn:"Start learning",cardTest:"Knowledge diagnostic",cardTestD:"Take an original quiz and review explanations.",startTest:"Start quiz",cardAI:"AI Math Tutor",cardAID:"Learn through hints and questions, not just answers.",askAI:"Ask tutor",cardProgress:"Learning progress",cardProgressD:"Review lesson completion and your latest diagnostic result.",viewReport:"View report",unitMap:"Unit learning map",unitMapSub:"Lesson 0 is available. Other topics will be added later.",lessonTitle:"Statistical Thinking & Data Types",objectives:"Learning Objectives",objectivesText:"Identify statistical questions; distinguish categorical and numerical data; understand discrete and continuous data; explore data collection, populations, samples and bias.",remember:"Remember",rememberText:"Ask: Does the data describe categories or quantities? If quantities, are they counted or measured?",completeLesson:"Mark lesson complete",quizTitle:"Knowledge Diagnostic",quizSub:"Choose the best answer. Review explanations after submitting. Original platform practice.",submit:"Submit answers",tutorTitle:"AI Math Tutor",tutorSub:"Ask about a concept. The tutor will guide your reasoning with hints.",reportTitle:"My Learning Report",reportSub:"A summary of learning progress on this device.",lessonStatus:"Lesson status",lastScore:"Latest quiz",nextStep:"Suggested next step"}
+};
+const zh={eyebrow:"MYP MATHEMATICS · UNIT 5",heroText:"成为数据侦探：学习收集、整理、表示和解释数据，用证据支持你的结论。",progress:"学习进度",courseMenu:"课程目录",overview:"单元首页",lesson0:"统计思维与数据类型",diagnostic:"知识诊断",aiTutor:"AI 数学导师",report:"学习报告",learn:"学习课程",welcome:"欢迎来到 Data Detectives",welcomeSub:"本单元将带你探索数据如何帮助我们理解真实世界。",cardLearn:"双语知识学习",cardLearnD:"通过概念、例子和常见错误建立统计学基础。",startLearn:"开始学习",cardTest:"知识点诊断",cardTestD:"完成原创小测，查看答案解析和当前表现。",startTest:"开始测试",cardAI:"AI 数学导师",cardAID:"通过提问和提示，帮助你理解概念，而不是直接抄答案。",askAI:"向导师提问",cardProgress:"学习成长报告",cardProgressD:"查看课程完成情况和最近一次诊断成绩。",viewReport:"查看报告",unitMap:"本单元学习地图",unitMapSub:"当前开放第一课，其余单元内容将在后续逐步加入。",lessonTitle:"统计思维与数据类型",objectives:"学习目标 Learning Objectives",objectivesText:"识别统计问题；区分类别数据和数值数据；理解离散与连续数据；了解数据收集、总体、样本和偏差。",remember:"记住 Remember",rememberText:"数据分类时先问：它描述类别，还是表示数量？如果是数量，它是计数还是测量？",completeLesson:"标记本课已学习",quizTitle:"知识点诊断",quizSub:"选择最合适的答案。提交后查看解析。此为平台原创练习。",submit:"提交答案",tutorTitle:"AI 数学导师",tutorSub:"输入你不理解的概念，导师会先给提示，再帮助你自己推理。",reportTitle:"我的学习报告",reportSub:"本设备上的学习记录概览。",lessonStatus:"课程状态",lastScore:"最近测试",nextStep:"建议下一步"};
+document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";let t=lang==="zh"?zh:translations.en;document.querySelectorAll("[data-i18n]").forEach(el=>{let k=el.dataset.i18n;if(t[k])el.textContent=t[k]});document.documentElement.lang=lang==="zh"?"zh-CN":"en";updateReport()};
+renderQuiz();updateProgress();
+</script>
+</body>
+</html>
